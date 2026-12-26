@@ -1,0 +1,8 @@
+.bash*
+.cache/
+.config/
+.gitconfig
+.lesshst
+.motd_shown
+*.pyc
+__pycache__/
